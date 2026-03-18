@@ -1,0 +1,38 @@
+
+body {
+    padding-top: 56px;
+    scroll-behavior: smooth;
+}
+
+
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1470');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.card-img-top {
+    height: 350px;
+    object-fit: cover;
+    transition: opacity 0.3s;
+}
+
+.card-img-top:hover {
+    opacity: 0.8;
+}
+
+
+footer a i:hover {
+    color: #ffc107;
+    transition: 0.3s;
+}
+
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+}
